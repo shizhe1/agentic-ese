@@ -3,8 +3,7 @@
 Companion code for the paper
 
 > Zhe Shi, **Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties**,
-> arXiv:2611.35316 [cond-mat.mtrl-sci] (2026).
-> [arxiv.org/abs/2611.35316](https://arxiv.org/abs/2611.35316)
+> [arXiv:2611.35316](https://arxiv.org/abs/2611.35316) (2026).
 
 This work builds on our earlier papers on deep elastic strain engineering:
 

@@ -13,4 +13,10 @@ preferred-citation:
     - family-names: Shi
       given-names: Zhe
   year: 2026
-  status: submitted
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.35316"
+      description: "arXiv identifier"
+  doi: "10.48550/arXiv.2611.35316"
+  url: "https://arxiv.org/abs/2611.35316"

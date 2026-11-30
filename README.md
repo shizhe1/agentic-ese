@@ -2,8 +2,9 @@
 
 Companion code for the paper
 
-> Zhe Shi, **Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties**
-> (submitted, 2026).
+> Zhe Shi, **Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties**,
+> arXiv:2611.35316 [cond-mat.mtrl-sci] (2026).
+> [arxiv.org/abs/2611.35316](https://arxiv.org/abs/2611.35316)
 
 This work builds on our earlier papers on deep elastic strain engineering:
 
@@ -126,7 +127,23 @@ Everything computed is written under `runs/` (set `ESE_RUNS_DIR` to put it elsew
 
 ## Citation
 
-See `CITATION.cff`. The citation will be updated when the paper is published.
+If you use this code, please cite the paper:
+
+```bibtex
+@article{shi2026agentic,
+  title         = {Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties},
+  author        = {Shi, Zhe},
+  journal       = {arXiv preprint arXiv:2611.35316},
+  year          = {2026},
+  eprint        = {2611.35316},
+  archivePrefix = {arXiv},
+  primaryClass  = {cond-mat.mtrl-sci},
+  doi           = {10.48550/arXiv.2611.35316},
+  url           = {https://arxiv.org/abs/2611.35316}
+}
+```
+
+GitHub's "Cite this repository" button reads the same reference from `CITATION.cff`.
 
 ## License
 
